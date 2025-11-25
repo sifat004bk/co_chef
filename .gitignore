@@ -1,0 +1,4 @@
+project_context/
+.claude/
+.gemini/
+.DS_Store
